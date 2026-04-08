@@ -1,7 +1,18 @@
-# System Monitoring Utility
+# Python System Monitoring tool
 
 This project is a lightweight Python system monitor with a live terminal dashboard, CSV logging, and threshold-based alerts.
 
+## Demo
+
+![System Monitor Dashboard](./assets/dashboard.png)
+
+## Why This Matters
+
+This project demonstrates practical system observability and automation using lightweight scripting. In IT and infrastructure environments, engineers need real-time visibility into system performance to identify bottlenecks, troubleshoot issues, and prevent failures.
+
+This tool simulates that workflow by continuously monitoring system health, logging performance data, and alerting when resource usage exceeds defined thresholds.
+
+---
 ## Features
 
 - CPU, memory, disk, and network monitoring
@@ -15,6 +26,16 @@ This project is a lightweight Python system monitor with a live terminal dashboa
 
 - `system_monitor.py`: main monitoring script
 - `requirements.txt`: Python dependency list
+
+## System Architecture
+
+```text
+Operating System
+   -> psutil collects system metrics
+   -> Python script processes data
+   -> Terminal dashboard displays real-time values
+   -> CSV logger stores historical metrics
+   -> Alert system checks thresholds
 
 ## Requirements
 
