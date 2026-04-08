@@ -3,8 +3,7 @@
 This project is a lightweight Python system monitor with a live terminal dashboard, CSV logging, and threshold-based alerts.
 
 ## Demo
-
-![System Monitor Dashboard](./assets/dashboard.png)
+<img width="1578" height="750" alt="image" src="https://github.com/user-attachments/assets/a713e462-93a2-49ad-a9b6-485ce194e369" />
 
 ## Why This Matters
 
